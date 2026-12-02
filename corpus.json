@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/lanus/acts",
+ "path": "argentina/buenos-aires/lanus/acts",
+ "acts": 108,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Lanús (SIBOM)",
+ "name": "Lanús",
+ "code": "AR-B-LANUS",
+ "language": "es",
+ "coverage": "108 acts, 112 dated versions from 2024-09-25 to 2026-06-26",
+ "history": "in-force",
+ "history_from": "2024-09-25",
+ "record_to": "2026-11-03",
+ "checked_on": "2026-11-03",
+ "record_note": "Publisher: Boletín Oficial Municipal de Lanús (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
